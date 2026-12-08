@@ -1,33 +1,22 @@
-HELP.md
-target/
-.mvn/wrapper/maven-wrapper.jar
-!**/src/main/**/target/
-!**/src/test/**/target/
+# Android Studio / Gradle generated files
+**/.gradle/
+**/build/
+**/local.properties
+**/.idea/
+**/*.iml
 
-### STS ###
-.apt_generated
-.classpath
-.factorypath
-.project
-.settings
-.springBeans
-.sts4-cache
+# Maven generated files
+**/target/
 
-### IntelliJ IDEA ###
-.idea
-*.iws
-*.iml
-*.ipr
+# Local Android project copy accidentally kept in backend folder
+/radar-backend/app/
+/radar-backend/build.gradle.kts
+/radar-backend/gradle.properties
+/radar-backend/gradle/
+/radar-backend/gradlew
+/radar-backend/gradlew.bat
+/radar-backend/settings.gradle.kts
 
-### NetBeans ###
-/nbproject/private/
-/nbbuild/
-/dist/
-/nbdist/
-/.nb-gradle/
-build/
-!**/src/main/**/build/
-!**/src/test/**/build/
-
-### VS Code ###
-.vscode/
+# IDE-managed workspace metadata
+/.github/modernize/
+.DS_Store
