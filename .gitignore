@@ -8,6 +8,9 @@
 # Maven generated files
 **/target/
 
+# Interface mockups are kept locally and excluded from this repository
+/radar-frontend/mockups/
+
 # Local Android project copy accidentally kept in backend folder
 /radar-backend/app/
 /radar-backend/build.gradle.kts
